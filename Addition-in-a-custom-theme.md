@@ -1,6 +1,6 @@
 You can see a example with [https://github.com/Lacro59/playnite-defaultextend-theme](https://github.com/Lacro59/playnite-defaultextend-theme).
 
-# Differents resources disponible with _[PluginSettings](https://playnite.link/docs/playnite9/tutorials/extensions/customUiIntegration.html#plugin-settings)_
+# Differents resources disponible with _[PluginSettings](https://playnite.link/docs/devel/tutorials/extensions/customUiIntegration.html#plugin-settings)_
 
 The _SourceName_ for the plugin is **LibraryManagement**
 
@@ -18,7 +18,7 @@ The _SourceName_ for the plugin is **LibraryManagement**
 | DataCount                      | int               | 0             | Count of feature icons                 |
 | DataList                       | List<ItemFeature> | List empty    | [details](https://github.com/Lacro59/playnite-librarymanagement-plugin/blob/Playnite9/Models/ItemFeature.cs) |
 
-# Integration of plugin elements with [ContentControl](https://playnite.link/docs/playnite9/tutorials/extensions/customUiIntegration.html#theme-integration)
+# Integration of plugin elements with [ContentControl](https://playnite.link/docs/devel/tutorials/extensions/customUiIntegration.html#theme-integration)
 
 ## Visibility 
 
