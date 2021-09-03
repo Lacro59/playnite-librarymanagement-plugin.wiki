@@ -1,1 +1,4 @@
-Welcome to the playnite-librarymanagement-plugin wiki!
+## Custom theme
+* [Addition in a custom theme](https://github.com/Lacro59/playnite-librarymanagement-plugin/wiki/Addition-in-a-custom-theme)
+* [Use localization string in a custom theme](https://github.com/Lacro59/playnite-librarymanagement-plugin/wiki/Use-localization-string-in-a-custom-theme)
+* [Use font in a custom theme](https://github.com/Lacro59/playnite-librarymanagement-plugin/wiki/Use-font-in-a-custom-theme)
