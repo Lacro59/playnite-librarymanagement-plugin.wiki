@@ -50,7 +50,7 @@ If the item is not enabled in the plugin settings, it is collapsed.
 
 ## Custom elements with plugin data
 
-### Custom list of supported languages (example)
+### Custom list of supported features(example)
 ```
 <ListBox ItemsSource="{PluginSettings Plugin=LibraryManagement, Path=DataList}">
     <ListBox.ItemTemplate>
