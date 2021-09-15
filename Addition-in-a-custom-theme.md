@@ -16,7 +16,7 @@ The _SourceName_ for the plugin is **LibraryManagement**
 | ------------------------------ | ----------------- | ------------- | -------------------------------------- |
 | HasData                        | bool              | false         | Indicates if the game has data.        |
 | DataCount                      | int               | 0             | Count of feature icons                 |
-| DataList                       | List<ItemFeature> | List empty    | [details](https://github.com/Lacro59/playnite-librarymanagement-plugin/blob/Playnite9/Models/ItemFeature.cs) |
+| DataList                       | List<ItemFeature> | List empty    | [details](https://github.com/Lacro59/playnite-librarymanagement-plugin/blob/master/source/Models/ItemFeature.cs) |
 
 # Integration of plugin elements with [ContentControl](https://playnite.link/docs/devel/tutorials/extensions/customUiIntegration.html#theme-integration)
 
@@ -44,7 +44,7 @@ If the item is not enabled in the plugin settings, it is collapsed.
 
 ### Features icons list (supporting the different options in the plugin settings)
 ```
-<ContentControl x:Name="LibraryManagement_LmFeaturesIconList" Height="obligatory" />
+<ContentControl x:Name="LibraryManagement_PluginFeaturesIconList" Height="obligatory" />
 ```
 ![](https://i.imgur.com/VeUzgNX.png)
 
@@ -52,7 +52,7 @@ If the item is not enabled in the plugin settings, it is collapsed.
 
 ### Custom list of supported languages (example)
 ```
-<ListBox ItemsSource="{DynamicResource Cl_ListNativeSupport}">
+<ListBox ItemsSource="{PluginSettings Plugin=LibraryManagement, Path=DataList}">
     <ListBox.ItemTemplate>
         <DataTemplate>
             <Grid Margin="0,2">
