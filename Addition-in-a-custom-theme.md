@@ -8,7 +8,8 @@ The _SourceName_ for the plugin is **LibraryManagement**
 
 | CustomOption                   | Type                   | Default       | Description                                                 |
 | ------------------------------ | ---------------------- | ------------- | ----------------------------------------------------------- |
-| EnableIntegrationFeatures      | bool                   | false         | Parameters to display or not the plugin feature icons list. | 
+| EnableIntegrationFeatures      | bool                   | true          | Parameters to display or not the plugin feature icons list. | 
+| EnableIntegrationAgeRatings    | bool                   | true          | Parameters to display or not the plugin age rating icons.   | 
 
 ### Plugin data for game selected
 
@@ -47,6 +48,11 @@ If the item is not enabled in the plugin settings, it is collapsed.
 <ContentControl x:Name="LibraryManagement_PluginFeaturesIconList" Height="obligatory" />
 ```
 ![](https://i.imgur.com/VeUzgNX.png)
+
+### Age icons (supporting the different options in the plugin settings)
+```
+<ContentControl x:Name="LibraryManagement_PluginAgeRating" Height="obligatory" />
+```
 
 ## Custom elements with plugin data
 
